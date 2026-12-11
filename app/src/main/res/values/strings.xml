@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Fun Kids World</string>
+    <string name="loading_title">Fun Kids World</string>
+    <string name="loading_subtitle">Waking up the animal buddies…</string>
+    <string name="control_auto_play_on">AUTO: ON</string>
+    <string name="control_auto_play_off">AUTO: OFF</string>
+    <string name="control_music_on">MUSIC: ON</string>
+    <string name="control_music_off">MUSIC: OFF</string>
+    <string name="control_sfx_on">SFX: ON</string>
+    <string name="control_sfx_off">SFX: OFF</string>
+    <string name="control_fullscreen_enter">FULL</string>
+    <string name="control_fullscreen_exit">EXIT</string>
+    <string name="music_volume_label">VOL %1$d%%</string>
+    <string name="level_label">LEVEL %1$d</string>
+    <string name="coins_label">%1$d</string>
+    <string name="level_clear_banner">LEVEL %1$d COMPLETE! NEXT WORLD…</string>
+    <string name="auto_recovery_banner">ROCKET RESCUE! BACK ON TRACK!</string>
+    <string name="manual_tap_hint">TAP ANYWHERE TO JUMP!</string>
+    <string name="cd_loading_art">Colorful cartoon animals running across a rainbow bridge</string>
+    <string name="cd_toggle_auto_play">Toggle Auto Play</string>
+    <string name="cd_toggle_music">Toggle Background Music</string>
+    <string name="cd_toggle_sfx">Toggle Sound Effects</string>
+    <string name="cd_music_volume">Background Music Volume</string>
+    <string name="cd_toggle_fullscreen">Toggle Full Screen</string>
+</resources>

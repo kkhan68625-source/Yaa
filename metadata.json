@@ -1,0 +1,6 @@
+{
+  "name": "Fun Kids World",
+  "description": "24/7 automatic cartoon adventure game where animated animals run, jump, collect rewards, and explore endless colorful worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
